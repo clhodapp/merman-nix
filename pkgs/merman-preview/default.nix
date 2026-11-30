@@ -3,12 +3,12 @@
 # Upstream's newest tag, prerelease or not. update.yml moves it.
 { buildMerman, fetchFromGitHub }:
 buildMerman rec {
-  version = "0.10.0-alpha.2";
+  version = "0.11.0";
   src = fetchFromGitHub {
     owner = "Latias94";
     repo = "merman";
     rev = "v${version}";
-    hash = "sha256-sgIpNj+Ys9fGdYnOg8EQivXULsFye/Wgx4uvE6MWNVU=";
+    hash = "sha256-sF0JRMT+7nBs/Irr3MUlfRCDsExhibK5LcGU78U3JK0=";
   };
-  cargoHash = "sha256-cWE0sbSRWyxWs+PaWUntSaF49D+zniu2KojaVJFjwv4=";
+  cargoHash = "sha256-GVFUwz8YkpHaIB29iHmYE163nfnGun7d5pnJilVlB7U=";
 }
