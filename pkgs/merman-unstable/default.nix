@@ -4,12 +4,12 @@
 # snapshot date and the commit. update.yml moves all three.
 { buildMerman, fetchFromGitHub }:
 buildMerman {
-  version = "0.12.3-unstable-2026-12-09";
+  version = "0.12.4-unstable-2026-12-12";
   src = fetchFromGitHub {
     owner = "Latias94";
     repo = "merman";
-    rev = "e215ec6e6b1f846d507e62449f16a46a6395c9c6";
-    hash = "sha256-F44ALIhi3jPdXZImwS4YOSfXYB6rs5SWzfc8QdNvwfA=";
+    rev = "51551266c201921db300d4fb585cce1ffdb0eb7a";
+    hash = "sha256-0QYoAQXoklLlj4ZsZs9bRJCP9Rle73JyP7iX/THv9lI=";
   };
-  cargoHash = "sha256-ZSWPrVpLrQ6fYIN9/XDomUQQPUpouTCfbXg5wjzqzO0=";
+  cargoHash = "sha256-BJ9YaGvA6dfUiz+AcZ25tLEWGJ1TtC3N/bj3cey4KPM=";
 }
