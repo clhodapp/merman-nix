@@ -8,8 +8,8 @@ buildMerman {
   src = fetchFromGitHub {
     owner = "Latias94";
     repo = "merman";
-    rev = "c08aa2b851692f5a2f04fe18ab896ead128cd643";
-    hash = "sha256-c9fJyzEg6txMdQ7qXOK075sABp/gVkeRzogP0cMdDr4=";
+    rev = "ce480efd171dbcf974ca471ba709134818992f76";
+    hash = "sha256-2xUmXmiZBsIQTWegjvCoIK+LmHbILX8ESlrhYGvyFW0=";
   };
   cargoHash = "sha256-rLMwGwjL4PEJbfXyPzXzz6kHOGp9ykRJCC+VnU26rfU=";
 }
