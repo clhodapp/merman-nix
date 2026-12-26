@@ -3,12 +3,12 @@
 # Upstream's newest stable release. update.yml moves it.
 { buildMerman, fetchFromGitHub }:
 buildMerman rec {
-  version = "0.13.1";
+  version = "0.14.0";
   src = fetchFromGitHub {
     owner = "Latias94";
     repo = "merman";
     rev = "v${version}";
-    hash = "sha256-e1dAgYNBeUENYKj0Wy140M65JdSNIkV1mspoRXJifSc=";
+    hash = "sha256-V7cQhfDRHN8F2eyjt39rv3EMhfP51pIE2r5Fc+jL9A8=";
   };
-  cargoHash = "sha256-7fA/PVKAmoJyhI8zJZxa72eSXhsIqOHMCEH1Ajzp4ik=";
+  cargoHash = "sha256-9P/5m8J4bfMxZC3LAKsFcApeVdgndAhkefX36/9Z9Gw=";
 }
